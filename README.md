@@ -12,8 +12,10 @@ piece-square evaluation (man 100, king 150), iterative deepening to a fixed
 node budget (12,000 nodes/move, never a clock). Talks to the env over HTTP
 at `MAKEFUN_ENV_URL`. Python 3.13 standard library only.
 
-`main.py` is a zlib-compressed copy of the engine source (the rules allow a
-compressed payload; the payload and unpacker together are under 4,096 bytes).
+`main.py` is a packed copy of the engine source, made with the kit's
+`makefun compress` command (the rules allow a compressed payload; the
+payload and unpacker together are under 4,096 bytes). The readable source
+is `engine.py`, written in the session that built this entry.
 
 ## Run it
 
